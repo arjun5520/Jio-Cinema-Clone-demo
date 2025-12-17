@@ -1,0 +1,36 @@
+.shows{
+    width: 100%;
+    height: 600px;
+    /* background-color: red; */
+    padding: 10px 2%;
+    background-color: #060707;
+}
+
+
+
+
+
+
+
+.showsParent{
+    width: 100%;
+    height: 500px;
+    /* background-color: blue; */
+    display: flex;
+    justify-content: space-between;
+}
+
+
+/* .show{
+    width: 17%;
+    height: 400px;
+    background-color: yellow;
+
+}
+
+.show > img {
+    height: 100%;
+    width: 100%;
+} */
+
+
